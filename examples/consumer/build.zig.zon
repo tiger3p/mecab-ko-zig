@@ -1,0 +1,11 @@
+.{
+    .name = .mecab_consumer,
+    .version = "0.1.0",
+    .fingerprint = 0x5a56aa5c08701a7e,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        // Relative to this example's build root. Change this path or replace with url/hash when copying out.
+        .mecab_ko = .{ .path = "../.." },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "main.zig", "hotswap_multitenant.zig", "README.md" },
+}

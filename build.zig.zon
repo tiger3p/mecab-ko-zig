@@ -1,0 +1,24 @@
+.{
+    .name = .mecab_ko,
+    .fingerprint = 0x70bbb2e8da599aed, // Changing this changes package identity.
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "cli",
+        "docs",
+        "tests/fixtures/tiny",
+        "README.md",
+        "sources.lock.json",
+        "examples/consumer/build.zig",
+        "examples/consumer/build.zig.zon",
+        "examples/consumer/main.zig",
+        "examples/consumer/hotswap_multitenant.zig",
+        "examples/consumer/README.md",
+        "LICENSE",
+        "THIRD_PARTY.md",
+        "third_party/licenses",
+    },
+}

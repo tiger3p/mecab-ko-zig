@@ -1,0 +1,4 @@
+cost-factor = 800
+bos-feature = BOS/EOS,*,*,*,*,*,*,*
+config-charset = UTF-8
+left-space-penalty-factor = 120,6000

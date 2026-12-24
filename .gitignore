@@ -1,0 +1,16 @@
+/.cache/
+/build/
+/data/
+/zig-out/
+/.zig-cache/
+/examples/consumer/.zig-cache/
+/examples/consumer/zig-out/
+*.dic
+*.mkz
+*.bin
+*.o
+*.a
+*.so
+*.dylib
+*.tar.gz
+.DS_Store
